@@ -15,4 +15,4 @@ Para compilar y ejecutar la solución, descarga los archivos del proyecto y abre
 
 ## Enunciado
 
-El enunciado del examen se encuentra disponible en el repositorio académico de [Math Snoor](https://mathsnoor.com).
+El enunciado del examen se encuentra disponible en el repositorio [Math Snoor](https://mathsnoor.com).
