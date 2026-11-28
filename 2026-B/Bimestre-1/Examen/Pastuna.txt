@@ -1,0 +1,80 @@
+*********************************************
+Examen de Programacion Estructurada 2026 - B
+		David Pastuna
+*********************************************
+
+Elija el ejercicio a resolver
+1. Primera de opcion multiple
+2. Segunda de opcion multiple
+3. Coprimos
+4. Aproximacion de PI
+0. Terminar el programa
+
+
+Elija el ejercicio a resolver
+1. Primera de opcion multiple
+2. Segunda de opcion multiple
+3. Coprimos
+4. Aproximacion de PI
+0. Terminar el programa
+
+Ejercicio 1: Opcion multiple
+c)
+
+Elija el ejercicio a resolver
+1. Primera de opcion multiple
+2. Segunda de opcion multiple
+3. Coprimos
+4. Aproximacion de PI
+0. Terminar el programa
+
+Ejercicio 2: Opcion multiple
+d)
+
+Elija el ejercicio a resolver
+1. Primera de opcion multiple
+2. Segunda de opcion multiple
+3. Coprimos
+4. Aproximacion de PI
+0. Terminar el programa
+
+Ejercicio 3: Coprimos
+Termino	Pares
+1	76 y 29 son coprimos
+2	51 y 41 son coprimos
+3	55 y 49 son coprimos
+4	35 y 87 son coprimos
+5	25 y 9 son coprimos
+6	70 y 75 no son coprimos
+7	50 y 38 no son coprimos
+8	34 y 35 son coprimos
+9	24 y 82 no son coprimos
+10	69 y 23 no son coprimos
+11	32 y 31 son coprimos
+12	12 y 13 son coprimos
+13	6 y 16 no son coprimos
+14	44 y 33 no son coprimos
+15	61 y 14 son coprimos
+16	17 y 57 son coprimos
+17	44 y 53 son coprimos
+18	86 y 37 son coprimos
+19	94 y 64 no son coprimos
+20	62 y 81 son coprimos
+21	18 y 95 son coprimos
+22	53 y 71 son coprimos
+23	7 y 98 no son coprimos
+24	88 y 20 no son coprimos
+25	79 y 27 son coprimos
+26	6 y 48 no son coprimos
+27	92 y 55 son coprimos
+28	91 y 14 no son coprimos
+29	94 y 58 no son coprimos
+30	41 y 50 son coprimos
+
+Elija el ejercicio a resolver
+1. Primera de opcion multiple
+2. Segunda de opcion multiple
+3. Coprimos
+4. Aproximacion de PI
+0. Terminar el programa
+
